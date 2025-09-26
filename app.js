@@ -16,7 +16,7 @@ const randomColor = colors[Math.floor(Math.random()*colors.length)];
 if(clickedBox.style.backgroundColor===randomColor){
     score++;
     scoreDisplay.textContent = `Score: ${score}`;
-    alert("yay! You Matched the color 🎉")
+    alert("Yay! You Matched the color 🎉")
 }
 else{
     alert(`The color was ${randomColor}. Try Again! 😊`)
@@ -24,4 +24,5 @@ else{
 }
 for (let i = 0; i < colors.length; i++) {
   createColorBox(colors[i]);
+
 }
